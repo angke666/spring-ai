@@ -1,3 +1,19 @@
+# 鍓嶇椤圭洰鐩綍锛堟殏涓嶆帹閫侊級
+# spring-ai-vue/
+.vscode/
+.qoder/
+node_modules/
+dist/
+target/
+*.log
+*.swp
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+.idea/
+.DS_Store
+>>>>>>> 0dc5ea6d2bf98b2b1857250adbf21e093790b84b
 # Maven
 target/
 pom.xml.tag
@@ -36,3 +52,26 @@ Thumbs.db
 # Temporary files
 tmp/
 temp/
+
+# Frontend projects (not to be pushed)
+# spring-ai-vue/
+.qoder/
+node_modules/
+dist/
+=======
+# 前端项目目录（暂不推送）
+# spring-ai-vue/
+.vscode/
+.qoder/
+node_modules/
+dist/
+target/
+*.log
+*.swp
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+.idea/
+.DS_Store
+>>>>>>> 0dc5ea6d2bf98b2b1857250adbf21e093790b84b
